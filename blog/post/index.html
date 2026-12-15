@@ -21,28 +21,18 @@
 	<body>
 		<div class="wrap">
 			<header class="topbar">
-				<a class="brand brand-link" href="../../index.html">Francisco Vale</a>
+				<a class="brand" href="../../index.html">Francisco Vale</a>
 				<div class="toggle-group">
-					<button
-						id="theme-toggle"
-						type="button"
-						aria-label="Dark. Toggle color theme"
-						aria-pressed="false"
-					>
-						Dark
-					</button>
-					<button
-						id="lang-toggle"
-						type="button"
-						aria-label="PT. Toggle language"
-					>
-						PT
+					<button id="lang-toggle" type="button" aria-label="PT. Toggle language">PT</button>
+					<button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+						<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+						<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 					</button>
 				</div>
 			</header>
 
 			<main>
-				<section class="panel blog-post-shell">
+				<section class="blog-post-shell">
 					<a class="back-link" href="../index.html" data-i18n="blogBackToList"
 						>Back to all articles</a
 					>
@@ -51,7 +41,7 @@
 			</main>
 
 			<footer data-i18n="footer">
-				Open to remote and hybrid opportunities across Europe.
+				Porto, Portugal · Open to remote work in Europe
 			</footer>
 		</div>
 		<script src="../../scripts/generated/blog-posts.js"></script>

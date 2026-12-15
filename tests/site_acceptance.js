@@ -109,6 +109,8 @@ function runMainScript(scriptSource, posts) {
     createNode({ "data-i18n": "blogTitle" }),
     createNode({ "data-i18n": "blogAllTitle" }),
     createNode({ "data-i18n": "blogBackToList" }),
+    createNode({ "data-i18n": "role" }),
+    createNode({ "data-i18n": "projects" }),
   ];
   const documentElement = createNode();
   documentElement.lang = "en-US";
@@ -174,17 +176,27 @@ function runMainScript(scriptSource, posts) {
   vm.runInNewContext(scriptSource, sandbox, { filename: "scripts/main.js" });
 
   assert(document.documentElement.lang === "en-US", "Expected main.js to apply the default locale");
-  assert(themeToggle.textContent === "Dark", "Expected theme toggle label to reflect the next available theme");
-  assert(themeToggle.getAttribute("aria-label") === "Dark. Toggle color theme", "Expected theme toggle accessible name to include the visible label");
+  assert(themeToggle.getAttribute("aria-label") === "Dark mode", "Theme icon needs an accessible label");
+  assert(i18nNodes[3].textContent === "Senior Frontend Engineer", "Expected senior role in English");
   assert(themeToggle.getAttribute("aria-pressed") === "false", "Expected theme toggle to expose the current pressed state");
   assert(langToggle.textContent === "PT", "Expected language toggle label to reflect the alternate locale");
   assert(langToggle.getAttribute("aria-label") === "PT. Toggle language", "Expected language toggle accessible name to include the visible label");
   assert(resumeLink.getAttribute("href") === "assets/resume/2026/resume-en.html", "Expected resume CTA to point to the English public resume by default");
-  assert(preview.innerHTML.includes("blog/post/index.html?slug="), "Expected preview cards to be rendered");
-  assert(list.innerHTML.includes("post/index.html?slug="), "Expected blog index cards to be rendered");
+  assert(preview.innerHTML.includes("blog/post/index.html?slug="), "Expected preview links to be rendered");
+  assert(list.innerHTML.includes("post/index.html?slug="), "Expected blog index links to be rendered");
   assert(post.innerHTML.includes(posts[0].locales["en-US"].title), "Expected article page to render the selected post");
 
+  assert(preview.innerHTML.match(/<time /g)?.length === 3, "Show the three latest articles with dates");
+  assert(list.innerHTML.match(/<time /g)?.length === posts.length, "Show the complete archive");
+  themeToggle.click();
+  assert(documentElement.getAttribute("data-theme") === "dark", "Expected dark theme");
   langToggle.click();
+  assert(themeToggle.getAttribute("aria-pressed") === "true", "Language change should preserve theme");
+  assert(themeToggle.getAttribute("aria-label") === "Modo escuro", "Expected translated theme label");
+  assert(i18nNodes[3].textContent === "Engenheiro Frontend Sênior", "Expected senior role in Portuguese");
+  assert(i18nNodes[4].textContent === "Projetos selecionados", "Expected translated projects heading");
+  assertContains(preview.innerHTML, posts[0].locales["pt-BR"].title, "Portuguese preview");
+  assertContains(post.innerHTML, posts[0].locales["pt-BR"].title, "Portuguese article");
 
   assert(document.documentElement.lang === "pt-BR", "Expected language toggle to switch the active locale");
   assert(resumeLink.getAttribute("href") === "assets/resume/2026/resume-pt-br.html", "Expected resume CTA to point to the PT-BR public resume after language toggle");
@@ -215,6 +227,8 @@ function run() {
   assertFile(jsRel);
   assertFile(generatedBlogRel);
   assertFile(avatarRel);
+  assertFile("assets/fonts/geist.woff2");
+  assertFile("assets/fonts/geist-mono.woff2");
   assertFile(faviconRel);
   assertFile(resumeEnRel);
   assertFile(resumePtBrRel);
@@ -262,22 +276,17 @@ function run() {
     'data-resume-pt-br="assets/resume/2026/resume-pt-br.html"',
     'target="_blank"',
     'src="assets/img/chibi-avatar.jpg"',
-    'class="hero-card panel"',
-    'class="link-btn primary"',
-    'data-i18n="ctaContact"',
-    'data-i18n="about"',
-    'data-i18n="impactTitle"',
-    'data-i18n="impactItem1"',
-    'data-i18n="impactItem2"',
-    'data-i18n="impactItem3"',
-    'data-i18n="recruiterTitle"',
-    'data-i18n="recruiterSummary"',
-    'data-i18n="stackFrontendTitle"',
-    'data-i18n="stackBackendTitle"',
-    'data-i18n="stackToolsTitle"',
+    'class="avatar"',
+    'data-i18n="role"',
+    'data-i18n="bio"',
+    'data-i18n="experience"',
+    'data-i18n="projects"',
+    'href="https://github.com/chicojunior/orchestrator-bootstrap"',
+    'href="https://github.com/chicojunior/biotracker"',
+    'href="https://github.com/chicojunior/cc-stock-dashboard"',
+    'Senior Frontend Engineer',
     'data-i18n="blogTitle"',
     'data-blog-preview',
-    "stack-chip",
   ].forEach((expected) => assertContains(index, expected, indexRel));
 
   assertNotContains(index, 'href="old/CV-Current.pdf"', indexRel);
@@ -311,10 +320,10 @@ function run() {
   assertNotContains(index, "blowfish", indexRel);
 
   [
-    "--bg:#fbf4ef",
-    "--bg:#120d0b",
-    "object-position:center center",
-    ".blog-grid",
+    "--bg:#faf9f6",
+    "--bg:#191816",
+    "object-fit:cover",
+    ".writing-link",
     ".blog-body",
   ].forEach((expected) => assertContains(css, expected, cssRel));
   assertMatches(css, /border-radius:\s*50%/, cssRel);
@@ -326,8 +335,6 @@ function run() {
     "localStorage",
     "preferred-theme",
     "preferred-language",
-    "recruiterSummary",
-    "strong mid-level / early senior",
   ].forEach((expected) => assertContains(js, expected, jsRel));
 
   [
@@ -348,6 +355,10 @@ function run() {
   ].forEach((expected) => assertContains(favicon, expected, faviconRel));
 
   assertNotContains(favicon, "prefers-color-scheme", faviconRel);
+
+  for (const obsolete of ["strong mid-level", "Recruiter Snapshot", "remote and hybrid"]) {
+    assertNotContains(index + blogIndex + blogPost + js, obsolete, "public portfolio");
+  }
 
   const posts = evaluateBlogData(generatedBlog);
   assert(Array.isArray(posts), "Expected generated blog data to expose an array of posts");

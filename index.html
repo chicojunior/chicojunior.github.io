@@ -3,201 +3,89 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Francisco Vale | Frontend Engineer</title>
-		<meta
-			name="description"
-			content="Francisco Vale is a frontend developer focused on accessible interfaces, product clarity, and reliable delivery."
-		/>
-		<meta property="og:title" content="Francisco Vale | Frontend Developer" />
-		<meta
-			property="og:description"
-			content="Profile-style one-page portfolio with bilingual content and dark/light theme toggle."
-		/>
+		<title>Francisco Vale | Senior Frontend Engineer</title>
+		<meta name="description" content="Francisco Vale, Senior Frontend Engineer in Porto, Portugal. Angular, TypeScript, frontend modernization and tools for AI-assisted development." />
+		<link rel="canonical" href="https://chicojunior.dev/" />
+		<meta property="og:title" content="Francisco Vale | Senior Frontend Engineer" />
+		<meta property="og:description" content="Selected projects, experience and writing on frontend architecture, Angular and AI-assisted development." />
 		<meta property="og:type" content="website" />
 		<link rel="icon" type="image/svg+xml" href="assets/img/favicon-fv.svg" />
+		<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="styles/main.css" />
 	</head>
 	<body>
 		<div class="wrap">
 			<header class="topbar">
-				<div class="brand">Francisco Vale</div>
+				<img class="avatar" src="assets/img/chibi-avatar.jpg" alt="" width="88" height="88" />
 				<div class="toggle-group">
-					<button
-						id="theme-toggle"
-						type="button"
-						aria-label="Dark. Toggle color theme"
-						aria-pressed="false"
-					>
-						Dark
-					</button>
-					<button
-						id="lang-toggle"
-						type="button"
-						aria-label="PT. Toggle language"
-					>
-						PT
+					<button id="lang-toggle" type="button" aria-label="PT. Toggle language">PT</button>
+					<button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+						<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+						<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 					</button>
 				</div>
 			</header>
 
 			<main>
-				<section class="hero-card panel" aria-label="Introduction">
-					<img
-						class="avatar"
-						src="assets/img/chibi-avatar.jpg"
-						alt="Chibi avatar illustration of Francisco Vale"
-						width="220"
-						height="220"
-						decoding="async"
-					/>
-					<div class="hero-content">
-						<p class="hero-meta" data-i18n="heroMeta">@chicojunior</p>
-						<h1>Francisco Vale</h1>
-						<p class="headline" data-i18n="headline">
-							Frontend Engineer (Angular + TypeScript) focused on modern,
-							scalable product interfaces.
-						</p>
-						<p class="hero-note" data-i18n="heroNote">
-							I help teams modernize legacy frontends and ship clear, reliable
-							user experiences.
-						</p>
-
-						<nav class="links" aria-label="Main links">
-							<a
-								class="link-btn primary"
-								href="https://linkedin.com/in/franciscovale"
-								target="_blank"
-								rel="noopener noreferrer"
-								data-i18n="ctaContact"
-								>Contact</a
-							>
-							<a
-								class="link-btn"
-								href="https://github.com/chicojunior"
-								target="_blank"
-								rel="noopener noreferrer"
-								data-i18n="ctaGitHub"
-								>GitHub</a
-							>
-							<a
-								class="link-btn"
-								id="resume-link"
-								href="assets/resume/2026/resume-en.html"
-								data-resume-en="assets/resume/2026/resume-en.html"
-								data-resume-pt-br="assets/resume/2026/resume-pt-br.html"
-								target="_blank"
-								rel="noopener noreferrer"
-								data-i18n="ctaCV"
-								>CV</a
-							>
-							<a class="link-btn" href="blog/index.html" data-i18n="ctaBlog"
-								>Articles</a
-							>
-						</nav>
+				<div class="intro">
+					<h1>Francisco Vale</h1>
+					<p class="role" data-i18n="role">Senior Frontend Engineer</p>
+					<p class="bio" data-i18n="bio">I build and modernize web applications with Angular and TypeScript. For over a decade, I’ve worked with teams in Brazil and Europe on everything from mobile checkout to shared component libraries.</p>
+					<div class="links">
+						<a href="https://linkedin.com/in/franciscovale" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+						<a href="https://github.com/chicojunior" target="_blank" rel="noopener noreferrer">GitHub</a>
+						<a id="resume-link" href="assets/resume/2026/resume-en.html"
+							data-resume-en="assets/resume/2026/resume-en.html"
+							data-resume-pt-br="assets/resume/2026/resume-pt-br.html"
+							target="_blank" rel="noopener noreferrer" data-i18n="resume">Résumé</a>
 					</div>
+				</div>
+
+				<section aria-labelledby="projects">
+					<h2 id="projects" data-i18n="projects">Selected projects</h2>
+					<a class="project" href="https://github.com/chicojunior/orchestrator-bootstrap" target="_blank" rel="noopener noreferrer">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1.5"/><rect x="2" y="16" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/><path d="M12 8v4M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/></svg>
+						<span><strong>Orchestrator Bootstrap</strong>
+							<span data-i18n="agents">Sets up AI coding agents around each repository’s tools and conventions.</span>
+						</span>
+					</a>
+					<a class="project" href="https://github.com/chicojunior/biotracker" target="_blank" rel="noopener noreferrer">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h5l4-9 4 18 4-9h5"/></svg>
+						<span><strong>BioTracker</strong>
+							<span data-i18n="health">A local-first app for logging health metrics and reviewing trends over time.</span>
+						</span>
+					</a>
+					<a class="project" href="https://github.com/chicojunior/cc-stock-dashboard" target="_blank" rel="noopener noreferrer">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v3m0 9v4m7-18v3m0 6v5m7-8v3m0 7v4"/><rect x="3" y="7" width="4" height="9" rx="1"/><rect x="10" y="5" width="4" height="6" rx="1"/><rect x="17" y="11" width="4" height="7" rx="1"/></svg>
+						<span><strong>CC Stock Dashboard</strong>
+							<span data-i18n="stocks">An Angular dashboard that fetches stock data through a serverless API.</span>
+						</span>
+					</a>
 				</section>
 
-				<section class="panel" aria-labelledby="about-title">
-					<h2 class="section-title" id="about-title" data-i18n="aboutTitle">
-						About
-					</h2>
-					<p class="about-copy" data-i18n="about">
-						Frontend engineer with 10+ years building web products across Brazil
-						and Europe. I focus on UX clarity, maintainable architecture, and
-						consistent delivery in product teams.
-					</p>
+				<section aria-labelledby="experience">
+					<h2 id="experience" data-i18n="experience">Recent experience</h2>
+					<article>
+						<div class="row"><h3>Lisbon Nearshore</h3><span data-i18n="current">2025 — Present</span></div>
+						<p data-i18n="retail">I work on checkout and registration across a retail platform. I upgraded production apps to Angular 19 and 21 and introduced GitHub Copilot skills across eight repositories.</p>
+					</article>
+					<article>
+						<div class="row"><h3>Mozantech</h3><span>2023 — 2025</span></div>
+						<p data-i18n="telecom">I helped migrate telecom applications from AngularJS to Angular and built reusable components with TypeScript and RxJS.</p>
+					</article>
 				</section>
 
-				<section class="panel" aria-labelledby="impact-title">
-					<h2 class="section-title" id="impact-title" data-i18n="impactTitle">
-						Impact Highlights
-					</h2>
-					<ul class="impact-list">
-						<li data-i18n="impactItem1">
-							Modernized legacy frontends into Angular and TypeScript platforms
-							with reusable components.
-						</li>
-						<li data-i18n="impactItem2">
-							Improved team delivery consistency by structuring scalable
-							architecture and shared UI foundations.
-						</li>
-						<li data-i18n="impactItem3">
-							Delivered responsive and accessible interfaces for international
-							products with clear business focus.
-						</li>
-					</ul>
-				</section>
-
-				<section class="panel" aria-labelledby="recruiter-title">
-					<h2
-						class="section-title"
-						id="recruiter-title"
-						data-i18n="recruiterTitle"
-					>
-						Recruiter Snapshot
-					</h2>
-					<p class="about-copy recruiter-summary" data-i18n="recruiterSummary">
-						Angular and TypeScript focused frontend engineer with strong
-						delivery ownership and international product exposure. Positioning:
-						strong mid-level / early senior, with clear growth toward senior
-						scope.
-					</p>
-				</section>
-
-				<section class="panel" aria-labelledby="stack-title">
-					<h2 class="section-title" id="stack-title" data-i18n="stackTitle">
-						Tech Stack
-					</h2>
-					<div class="stack-grid">
-						<article class="stack-card">
-							<h3 data-i18n="stackFrontendTitle">Frontend</h3>
-							<div class="chips">
-								<span class="stack-chip">TypeScript</span>
-								<span class="stack-chip">Angular</span>
-								<span class="stack-chip">React</span>
-							</div>
-						</article>
-						<article class="stack-card">
-							<h3 data-i18n="stackBackendTitle">Backend</h3>
-							<div class="chips">
-								<span class="stack-chip">Node.js</span>
-								<span class="stack-chip">Express</span>
-								<span class="stack-chip">REST APIs</span>
-							</div>
-						</article>
-						<article class="stack-card">
-							<h3 data-i18n="stackToolsTitle">Tools</h3>
-							<div class="chips">
-								<span class="stack-chip">Git</span>
-								<span class="stack-chip">Jest</span>
-								<span class="stack-chip">Cypress</span>
-								<span class="stack-chip">Figma</span>
-							</div>
-						</article>
+				<section aria-labelledby="blog-title">
+					<div class="row">
+						<h2 id="blog-title" data-i18n="blogTitle">Writing</h2>
+						<a href="blog/index.html" data-i18n="blogViewAll">All articles →</a>
 					</div>
-				</section>
-
-				<section class="panel" aria-labelledby="blog-title">
-					<div class="section-heading">
-						<div>
-							<h2 class="section-title" id="blog-title" data-i18n="blogTitle">
-								Latest Technical Writing
-							</h2>
-							<p class="section-note" data-i18n="blogIntro">
-								Technical posts derived from the newsletter pipeline and
-								rewritten for a broader engineering audience.
-							</p>
-						</div>
-						<a class="link-btn" href="blog/index.html" data-i18n="blogViewAll"
-							>View all articles</a
-						>
-					</div>
-					<div class="blog-grid" data-blog-preview></div>
+					<div data-blog-preview></div>
 				</section>
 			</main>
-
-			<footer data-i18n="footer">
-				Open to remote and hybrid opportunities across Europe.
+			<footer>
+				<span data-i18n="footer">Porto, Portugal · Open to remote work in Europe</span>
+				<a href="#" data-i18n="top">Back to top ↑</a>
 			</footer>
 		</div>
 		<script src="scripts/generated/blog-posts.js"></script>

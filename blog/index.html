@@ -11,7 +11,7 @@
 		<meta property="og:title" content="Technical Writing | Francisco Vale" />
 		<meta
 			property="og:description"
-			content="Technical articles derived from Francisco Vale's newsletter research and rewritten for a broader engineering audience."
+			content="Francisco Vale on frontend architecture and building software with AI."
 		/>
 		<meta property="og:type" content="website" />
 		<link rel="icon" type="image/svg+xml" href="../assets/img/favicon-fv.svg" />
@@ -20,57 +20,24 @@
 	<body>
 		<div class="wrap">
 			<header class="topbar">
-				<a class="brand brand-link" href="../index.html">Francisco Vale</a>
+				<a class="brand" href="../index.html">Francisco Vale</a>
 				<div class="toggle-group">
-					<button
-						id="theme-toggle"
-						type="button"
-						aria-label="Dark. Toggle color theme"
-						aria-pressed="false"
-					>
-						Dark
-					</button>
-					<button
-						id="lang-toggle"
-						type="button"
-						aria-label="PT. Toggle language"
-					>
-						PT
+					<button id="lang-toggle" type="button" aria-label="PT. Toggle language">PT</button>
+					<button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+						<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+						<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 					</button>
 				</div>
 			</header>
 
 			<main>
-				<section class="panel" aria-labelledby="blog-page-title">
-					<p class="hero-meta">journal</p>
-					<h1 id="blog-page-title" data-i18n="blogAllTitle">
-						Technical Writing
-					</h1>
-					<p class="about-copy" data-i18n="blogAllIntro">
-						Standalone technical articles derived from the newsletter pipeline
-						and rewritten for a broader engineering audience.
-					</p>
-					<div class="links">
-						<a class="link-btn" href="../index.html" data-i18n="blogBackHome"
-							>Back home</a
-						>
-					</div>
-				</section>
-
-				<section class="panel" aria-labelledby="blog-list-title">
-					<h2
-						class="section-title"
-						id="blog-list-title"
-						data-i18n="blogListTitle"
-					>
-						All articles
-					</h2>
-					<div class="blog-grid" data-blog-list></div>
-				</section>
+				<h1 data-i18n="blogAllTitle">Writing</h1>
+				<p class="bio" data-i18n="blogAllIntro">Notes on frontend architecture and building software with AI.</p>
+				<div data-blog-list></div>
 			</main>
 
 			<footer data-i18n="footer">
-				Open to remote and hybrid opportunities across Europe.
+				Porto, Portugal · Open to remote work in Europe
 			</footer>
 		</div>
 		<script src="../scripts/generated/blog-posts.js"></script>

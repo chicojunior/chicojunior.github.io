@@ -5,83 +5,55 @@ const DEFAULT_THEME = "light";
 
 const translations = {
   "en-US": {
-    heroMeta: "@chicojunior",
-    headline: "Frontend Engineer (Angular + TypeScript) focused on modern, scalable product interfaces.",
-    heroNote: "I help teams modernize legacy frontends and ship clear, reliable user experiences.",
-    ctaContact: "Contact",
-    ctaGitHub: "GitHub",
-    ctaCV: "CV",
-    ctaBlog: "Articles",
-    aboutTitle: "About",
-    about: "Frontend engineer with 10+ years building web products across Brazil and Europe. I focus on UX clarity, maintainable architecture, and consistent delivery in product teams.",
-    impactTitle: "Impact Highlights",
-    impactItem1: "Modernized legacy frontends into Angular and TypeScript platforms with reusable components.",
-    impactItem2: "Improved team delivery consistency by structuring scalable architecture and shared UI foundations.",
-    impactItem3: "Delivered responsive and accessible interfaces for international products with clear business focus.",
-    recruiterTitle: "Recruiter Snapshot",
-    recruiterSummary: "Angular and TypeScript focused frontend engineer with strong delivery ownership and international product exposure. Positioning: strong mid-level / early senior, with clear growth toward senior scope.",
-    stackTitle: "Tech Stack",
-    stackFrontendTitle: "Frontend",
-    stackBackendTitle: "Backend",
-    stackToolsTitle: "Tools",
-    blogTitle: "Latest Technical Writing",
-    blogIntro: "Technical posts derived from the newsletter pipeline and rewritten for a broader engineering audience.",
-    blogViewAll: "View all articles",
-    blogAllTitle: "Technical Writing",
-    blogAllIntro: "Standalone technical articles derived from the newsletter pipeline and rewritten for a broader engineering audience.",
-    blogListTitle: "All articles",
-    blogReadArticle: "Read article",
-    blogBackHome: "Back home",
-    blogBackToList: "Back to all articles",
-    blogPublished: "Published",
+    role: "Senior Frontend Engineer",
+    bio: "I build and modernize web applications with Angular and TypeScript. For over a decade, I’ve worked with teams in Brazil and Europe on everything from mobile checkout to shared component libraries.",
+    resume: "Résumé",
+    projects: "Selected projects",
+    agents: "Sets up AI coding agents around each repository’s tools and conventions.",
+    health: "A local-first app for logging health metrics and reviewing trends over time.",
+    stocks: "An Angular dashboard that fetches stock data through a serverless API.",
+    experience: "Recent experience",
+    current: "2025 — Present",
+    retail: "I work on checkout and registration across a retail platform. I upgraded production apps to Angular 19 and 21 and introduced GitHub Copilot skills across eight repositories.",
+    telecom: "I helped migrate telecom applications from AngularJS to Angular and built reusable components with TypeScript and RxJS.",
+    blogTitle: "Writing",
+    blogViewAll: "All articles →",
+    footer: "Porto, Portugal · Open to remote work in Europe",
+    top: "Back to top ↑",
+    blogAllTitle: "Writing",
+    blogAllIntro: "Notes on frontend architecture and building software with AI.",
+    blogBackToList: "All articles",
     blogReadingTime: "min read",
-    blogEmpty: "No published technical articles yet.",
+    blogEmpty: "No articles yet.",
     blogNotFoundTitle: "Article not found",
-    blogNotFoundBody: "The requested article slug does not match any generated post.",
-    footer: "Open to remote and hybrid opportunities across Europe.",
-    themeDarkLabel: "Dark",
-    themeLightLabel: "Light",
-    themeToggleAria: "Toggle color theme",
+    blogNotFoundBody: "This article is unavailable.",
+    themeToggleAria: "Dark mode",
     langToggleAria: "Toggle language"
   },
   "pt-BR": {
-    heroMeta: "@chicojunior",
-    headline: "Frontend Engineer (Angular + TypeScript) focado em interfaces modernas e escaláveis.",
-    heroNote: "Ajudo times a modernizar frontends legados e entregar experiências claras e confiáveis.",
-    ctaContact: "Contato",
-    ctaGitHub: "GitHub",
-    ctaCV: "CV",
-    ctaBlog: "Artigos",
-    aboutTitle: "Sobre",
-    about: "Engenheiro Frontend com mais de 10 anos construindo produtos web no Brasil e na Europa. Foco em clareza de UX, arquitetura sustentável e entregas consistentes em times de produto.",
-    impactTitle: "Destaques de Impacto",
-    impactItem1: "Modernizei frontends legados em plataformas Angular e TypeScript com componentes reutilizáveis.",
-    impactItem2: "Melhorei a consistência de entrega dos times ao estruturar arquitetura escalável e bases de UI compartilhadas.",
-    impactItem3: "Entreguei interfaces responsivas e acessíveis para produtos internacionais com foco claro no negócio.",
-    recruiterTitle: "Resumo para Recrutadores",
-    recruiterSummary: "Engenheiro Frontend com foco em Angular e TypeScript, forte ownership de entrega e exposição internacional em produtos. Posicionamento: strong mid-level / early senior, com evolução clara para escopo senior.",
-    stackTitle: "Stack Tecnológica",
-    stackFrontendTitle: "Frontend",
-    stackBackendTitle: "Backend",
-    stackToolsTitle: "Ferramentas",
-    blogTitle: "Escrita Técnica Recente",
-    blogIntro: "Posts técnicos derivados da pipeline de newsletter e reescritos para uma audiência mais ampla de engenharia.",
-    blogViewAll: "Ver todos os artigos",
-    blogAllTitle: "Escrita Técnica",
-    blogAllIntro: "Artigos técnicos independentes derivados da pipeline de newsletter e reescritos para uma audiência mais ampla de engenharia.",
-    blogListTitle: "Todos os artigos",
-    blogReadArticle: "Ler artigo",
-    blogBackHome: "Voltar para a home",
-    blogBackToList: "Voltar para todos os artigos",
-    blogPublished: "Publicado em",
+    role: "Engenheiro Frontend Sênior",
+    bio: "Há mais de dez anos, desenvolvo aplicações web com equipes no Brasil e na Europa. Hoje uso Angular e TypeScript para modernizar sistemas e criar componentes compartilhados.",
+    resume: "Currículo",
+    projects: "Projetos selecionados",
+    agents: "Configura agentes de IA conforme as ferramentas e convenções de cada repositório.",
+    health: "Registra indicadores de saúde no dispositivo e mostra a evolução ao longo do tempo.",
+    stocks: "Painel em Angular que consulta cotações de ações por uma API serverless.",
+    experience: "Experiência recente",
+    current: "2025 — Hoje",
+    retail: "Trabalho nos fluxos de compra e cadastro de uma plataforma de varejo. Atualizei aplicações em produção para Angular 19 e 21 e introduzi skills do GitHub Copilot em oito repositórios.",
+    telecom: "Participei da migração de aplicações de telecomunicações de AngularJS para Angular e criei componentes reutilizáveis com TypeScript e RxJS.",
+    blogTitle: "Artigos",
+    blogViewAll: "Ver todos →",
+    footer: "Porto, Portugal · Disponível para trabalho remoto na Europa",
+    top: "Voltar ao topo ↑",
+    blogAllTitle: "Artigos",
+    blogAllIntro: "Notas sobre arquitetura frontend e desenvolvimento de software com IA.",
+    blogBackToList: "Todos os artigos",
     blogReadingTime: "min de leitura",
-    blogEmpty: "Ainda não há artigos técnicos publicados.",
+    blogEmpty: "Ainda não há artigos publicados.",
     blogNotFoundTitle: "Artigo não encontrado",
-    blogNotFoundBody: "O slug solicitado não corresponde a nenhum post gerado.",
-    footer: "Disponível para oportunidades remotas e híbridas na Europa.",
-    themeDarkLabel: "Escuro",
-    themeLightLabel: "Claro",
-    themeToggleAria: "Alternar tema de cores",
+    blogNotFoundBody: "Este artigo está indisponível.",
+    themeToggleAria: "Modo escuro",
     langToggleAria: "Alternar idioma"
   }
 };
@@ -130,6 +102,7 @@ function escapeHtml(value) {
 function formatDate(dateValue, locale) {
   const parsed = new Date(`${dateValue}T12:00:00Z`);
   return new Intl.DateTimeFormat(locale, {
+    timeZone: "UTC",
     year: "numeric",
     month: "short",
     day: "numeric"
@@ -156,58 +129,28 @@ function renderTags(tags) {
     .join("")}</div>`;
 }
 
-function createBlogCard(post, linkPrefix) {
-  const entry = getPostLocale(post);
-  const dict = translations[activeLocale] || translations[DEFAULT_LOCALE];
-  if (!entry) {
-    return "";
-  }
-
-  const href = `${linkPrefix}${encodeURIComponent(post.slug)}`;
-  return `
-    <article class="blog-card">
-      <p class="blog-card-meta">${escapeHtml(formatDate(post.date, activeLocale))}</p>
-      <h3>${escapeHtml(entry.title)}</h3>
-      <p>${escapeHtml(entry.description)}</p>
-      ${renderTags(post.tags)}
-      <a class="link-btn" href="${href}">${escapeHtml(dict.blogReadArticle)}</a>
-    </article>
-  `;
-}
-
-function renderEmptyState(container) {
-  const dict = translations[activeLocale] || translations[DEFAULT_LOCALE];
-  container.innerHTML = `<p class="blog-empty">${escapeHtml(dict.blogEmpty)}</p>`;
-}
-
-function renderBlogPreview() {
-  const container = document.querySelector("[data-blog-preview]");
+function renderArticles(selector, linkPrefix, limit) {
+  const container = document.querySelector(selector);
   if (!container) {
     return;
   }
 
-  const posts = getPosts().slice(0, 3);
-  if (!posts.length) {
-    renderEmptyState(container);
-    return;
-  }
+  const links = getPosts().slice(0, limit).map((post) => {
+    const entry = getPostLocale(post);
+    if (!entry) {
+      return "";
+    }
 
-  container.innerHTML = posts.map((post) => createBlogCard(post, "blog/post/index.html?slug=")).join("");
-}
+    const href = linkPrefix + encodeURIComponent(post.slug);
+    return `
+      <a class="writing-link" href="${href}">
+        <span>${escapeHtml(entry.title)}</span>
+        <time datetime="${escapeHtml(post.date)}">${escapeHtml(formatDate(post.date, activeLocale))}</time>
+      </a>
+    `;
+  });
 
-function renderBlogIndex() {
-  const container = document.querySelector("[data-blog-list]");
-  if (!container) {
-    return;
-  }
-
-  const posts = getPosts();
-  if (!posts.length) {
-    renderEmptyState(container);
-    return;
-  }
-
-  container.innerHTML = posts.map((post) => createBlogCard(post, "post/index.html?slug=")).join("");
+  container.innerHTML = links.join("") || `<p>${escapeHtml(translations[activeLocale].blogEmpty)}</p>`;
 }
 
 function renderBlogPost() {
@@ -238,7 +181,7 @@ function renderBlogPost() {
 
   container.innerHTML = `
     <header class="blog-post-header">
-      <p class="blog-card-meta">${escapeHtml(dict.blogPublished)} · ${escapeHtml(published)} · ${escapeHtml(String(localized.readingTimeMinutes))} ${escapeHtml(dict.blogReadingTime)}</p>
+      <p class="blog-card-meta">${escapeHtml(published)} · ${escapeHtml(String(localized.readingTimeMinutes))} ${escapeHtml(dict.blogReadingTime)}</p>
       <h1>${escapeHtml(localized.title)}</h1>
       <p class="blog-post-summary">${escapeHtml(localized.description)}</p>
       ${renderTags(post.tags)}
@@ -250,9 +193,7 @@ function renderBlogPost() {
 function refreshThemeLabel(theme) {
   const dict = translations[activeLocale] || translations[DEFAULT_LOCALE];
   if (themeToggle) {
-    const themeLabel = theme === "light" ? dict.themeDarkLabel : dict.themeLightLabel;
-    themeToggle.textContent = themeLabel;
-    themeToggle.setAttribute("aria-label", `${themeLabel}. ${dict.themeToggleAria}`);
+    themeToggle.setAttribute("aria-label", dict.themeToggleAria);
     themeToggle.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
   }
   if (langToggle) {
@@ -298,8 +239,8 @@ function applyLanguage(locale) {
   });
   setStored("preferred-language", selected);
   refreshThemeLabel(getStored("preferred-theme") || DEFAULT_THEME);
-  renderBlogPreview();
-  renderBlogIndex();
+  renderArticles("[data-blog-preview]", "blog/post/index.html?slug=", 3);
+  renderArticles("[data-blog-list]", "post/index.html?slug=");
   renderBlogPost();
 }
 

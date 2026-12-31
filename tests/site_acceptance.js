@@ -356,6 +356,11 @@ function run() {
 
   assertNotContains(favicon, "prefers-color-scheme", faviconRel);
 
+  assertContains(index, '<link rel="canonical" href="https://chicojunior.dev/"', indexRel);
+  assertContains(index, '<meta property="og:url" content="https://chicojunior.dev/"', indexRel);
+  assertContains(blogIndex, '<link rel="canonical" href="https://chicojunior.dev/blog/"', blogIndexRel);
+  assertContains(blogIndex, '<meta property="og:url" content="https://chicojunior.dev/blog/"', blogIndexRel);
+
   for (const obsolete of ["strong mid-level", "Recruiter Snapshot", "remote and hybrid"]) {
     assertNotContains(index + blogIndex + blogPost + js, obsolete, "public portfolio");
   }
